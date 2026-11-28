@@ -4,78 +4,43 @@ Your prototype shows *what* the product looks like. This document explains *why*
 
 ## 1. The idea
 
-- **Customer:** Who exactly is it for?
-- **Problem:** What problem do they have today, and how do they solve it now?
-- **Solution:** What does your product do differently or better?
-- **Revenue:** How does the company make money?
+- **Customer:** The ideal customers would be homeowners, who have an interest in planning and implementing these principles into their daily lives. This could be launched as an Atlantic provinces release initially, this would allow me to maintain the bug fixes and add features as needed. 
+- **Problem:** The problem is most people have a hard time envisioning how their properties could look and function. The process of designing is done using numerous apps to do the same thing this app is aimed at doing. With limited homeowner knowledge, this app is aimed at producing possibilities that the user is unaware of. Permaculture principles if implemented on a larger scale would solve the climate crisis, the GHG are a major pollutant but its the fact that we changed the landscape to such a degree that the water doesnt have much opportunity to slow and infiltrate into the ground. Hence the land dries out. The evapotranspiration process releases vast amounts of water vapours into the atmosphere, known as flying rivers, this causes the clouds to become saturated and they rain. When I was young I remember the summer showers, every afternoon for 20-45 minutes it would gently shower, this is not happening because we have cut all the trees down in the most important sites and made the landscape drain water to the oceans as fast as possible. 
+- **Solution:** My app brings all these components together into a cohesive planning and design tool for the Atlantic region, initially. Proper techniques can be easily used to solve these issues. This app could help the customer to research the various options there are and specify the ones needed most. If you have a Tree Guild that using seven different layers combined to make a self sufficient guild that provides the nitrogen needed to grow, elements such as shade, plus a variety of edible foods that are resilient to climate change and drought, then that is a huge benefit to society. Most people falsely assume that planting a large amount of trees would actually reduce the amount of water because they would be using it all up, but the opposite is true, they provide shade for the earth and reduce evaporation from the topsoil. The roots also provide a direct path for the water to sink into the earth, some tree roots have been found hundreds of feet underground in caves and mines. The proper planning would produce properties that use passive solar heating and cooling, making our homes and properties more energy effiecient, attractive, and bountiful. Our cities could become paradises on Earth that maintain the environment and provide vast amounts of cheap or free food that is healthier and safer for us, and provide the cheap energy we need to live our daily lives. This would all be in tandem with providing clean, safe drinking water for everyone, everywhere on the planet. 
+ 
+- **Revenue:** There could be two types of revenue, first the company makes money based on a freemium basis, the first property on your account will be free which makes it ideal for homeowners and the people who would be using it to make money would be required to pay a small monthly fee for every property beyond the first one. The second option could also be used as a free use app until a time limit expires and then monthly fees can be added. The freemium version would allow more users to try it out for free on a long term basis, but would add a large amount of data storage on my end and the second option would allow them to try it out for free but only the expensive parts such as uploading images or LIDAR point cloud computing would be a paid feature. The pricing tier should cover the costs of the recurring storage and bandwidth cost. This would reduce my upkeep of the project and allow the customers to still gain lots of value from the app.
 
 ## 2. Where IT creates value
 
-Which parts of the value chain does your product change, and how? Which course concepts apply (e.g. scale, distribution channels, differentiation, data, switching costs)?
-
+The biggest advantage would be to map the workflow and observe the property as time passes, being able to collect pertinent data about the environment and climate and use that data to design the best outcomes. They could then be used to track those changes over the years and add the tracked data to the app. TerraForma can speed all these changes up by making the decision process shorter and easier to navigate. It can be used as a first step when assessing a new property that you havent seen yet. You could have an indepth view of the property and its basic info such as climate zones, percipitaion, wind direction etc. This would leave lots for an expert to work with, there are still soil testing and contamination testing and actually seeing the property compared to what google maps provides, they are not always up to date with reality. There are things like needing to identify the local species that are in the area and numerous other things not availible from a satelite picture. I've had my son and wife check out the app, the feedback has been mixed, alot of features are not easy to navigate or even to identify and I had to direct my son on how to make changes, so it is not as intuitive as I would like it to be. In the future I would have to set up support for the app and aquire the appropriate licenses for using the maps, figuring out how to store all this information online or locally on customers devices. 
+ 
 ## 3. Network effects
 
 Does your product get more valuable as more people use it?
 
-- Is it a **one-sided** or **two-sided** market? Who are the sides?
-- Where does the extra value come from as the network grows?
-- How would you solve the "empty network" problem at launch?
-- Point to the part of your prototype that shows this.
+- This is a very one-sided planning tool, the more people that download the app wont make it any better for the existing customers, unless they could share designs or connect virtually, which are features that are not designed yet. 
+- The extra value would come from shared projects between customers and an indirect value could be brought by an opt-in library of region specific reviewed options or download various packs specific to regions, climate zones, and required sun exposure. For a nominal fee, of course. Having studied and created my own homestead using permaculture principles, having one of my best friends growing up, becoming a permaculture teacher and start his own company, I feel like this places me a good position to have an expert in the field teach me and guide me through my own designs. Future iterations could have video tutorials by him as a business expert.
+- The initial empty network can be offset by creating a range of templates, sample plans, and reviewed regional resources.
+- The part of my prototype that shows this is the fact that I already have templates and samples created already.
 
 ## 4. Can it be copied? (the moat question)
 
 Anyone in this class could rebuild your website in a weekend with the same AI tool. So the code is **not** your competitive advantage.
 
-- What about your business is **valuable, rare, hard to imitate and well-organized** (VRIN)?
-- What would a competitor with a bigger budget need to copy you, and how long would it take?
-- Which of your advantages get *stronger* over time (data, network, brand, switching costs)?
+- What about your business is **valuable, rare, hard to imitate and well-organized** (VRIN)? Valuable - My app would make it easier to plan and implement designs for the average homeowner. Having the ability to geo-tag an apple tree for example and see how big the tree can get, and where and when the tree will cast its shadow for any day of the year would enable customers to invision their future designs with ease.
+- What would a competitor with a bigger budget need to copy you, and how long would it take? For a competitor to copy this app would only require the skills we learned in this class and access to a permaculture expert, which there are numorous experts across the country and internationally as well. Depending on how much info can be bridged between the expert and the engineer then not much more than a few weeks at best. 
+- Which of your advantages get *stronger* over time (data, network, brand, switching costs)? I could add improvements based on user feedback and project data, as well as expert input. Creating a strong app will build trust in my brand and constant interating will make it more expensive in regards to switching costs.
 
 ## 5. Cloud and operations
 
-What would it take to run this for real? Which parts would you buy as cloud services (SaaS, PaaS, IaaS), and what are the risks of relying on them?
+ For this I would have to add a download plan as a file/restore from file feature that would reduce the cost of starting up and reduce the risk of data loss. I would add an authenticator app to it such as Google or Apple auth services. The backend data should store user data keyed to their accounts. Syncing devices should have a way to reduce conficts or sort them as they appear. The engineering behind this will be a difficult task just based on the things I've used as cloud-based apps. Syncing is not an easy thing to implement properly. The last thing I considered is the obligations of holding that data on a server, this will require backups, privacy policy, deletion requests, breach requests and support emails. Customer privacy is the most important aspect of this, loss of trust will quickly destroy this app before it even starts. 
 
 ## 6. Risks and ethics
 
-What could go wrong — for your customers, their data, or society? What would you do about it?
+What could go wrong — for your customers, their data, or society? What would you do about it? This is a prototype and doesn't contain all the features that would enable this. There are no user accounts or cloud connections currently and that would have to be finished in the future. 
 
 ## Working notes (student-provided; develop into your own final wording)
 
 These notes organize the student's initial ideas. They are not a completed submission; add examples and make the final argument in your own words.
 
-### 1. The idea
-
-- **Customer:** People interested in permaculture, landscape design, and homesteading.
-- **Problem:** Planning and tracking a property with these principles in mind can be difficult. People may currently log information and design their properties manually.
-- **Solution:** TerraForma helps people plan and design properties in an ecologically thoughtful way.
-- **Revenue idea:** A freemium model: one project at no cost, with paid options for additional projects or company use. This pricing model is a proposal, not a feature in the current prototype.
-
-### 2. Where IT creates value
-
-- The product could be distributed online and might scale to organizations with many employees.
-- Keeping project data on a user's device is part of the current prototype's no-account approach. It also means users need to consider device loss and backups; browser-local storage is not cloud backup.
-- The hoped-for broader impact is to expose more people to permaculture principles and encourage more environmentally thoughtful decisions.
-
-### 3. Network effects
-
-- The idea so far is that wider adoption could increase awareness of permaculture. Explain whether that makes the product itself more valuable to each user, or is primarily a broader awareness benefit.
-- Still decide whether the product has one or two sides, where added value comes from as the network grows, and how it could address an empty-network problem. The current prototype does not include shared projects or a marketplace.
-
-### 4. Can it be copied?
-
-- **Value:** It could help people learn and make positive changes.
-- **Rarity:** The student believes there are not many apps focused on this kind of planning; support this with examples or research.
-- **Imitation:** Permaculture knowledge is part of the advantage, but may be imitable. Ease of use and keeping project work saved are other possible differentiators.
-- **Still decide:** What makes the organization well-positioned to use these strengths, and what specifically would take a competitor time or resources to reproduce?
-
-### 5. Cloud and operations
-
-- A real service would need ongoing hosting, code maintenance, and security updates, with costs for servers and the capacity to handle traffic.
-- A security breach could expose client information.
-- Distinguish the future hosted service from this prototype, which has no accounts or cloud sync and stores plan data in the user's browser.
-
-### 6. Risks and ethics
-
-- Customers might struggle to use the app successfully or might lose their saved data.
-- The hoped-for social benefit is greater awareness of ways to reduce environmental harm.
-- A robust, ongoing security process could reduce risks to customer data, especially if a future version introduces hosted accounts or sync.
-- Add specific ways to reduce usability and data-loss risks.
+The AI-use I used was mainly planning and designing the app. I used only VSCode and had it also summarize each commit and add dated notes to the project log. I had it provide bullet points on things to consider and had it check my work and help me to figure out how to add it to Moodle.

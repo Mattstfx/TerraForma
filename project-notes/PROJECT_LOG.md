@@ -8,6 +8,190 @@ Keep this up to date as you go — a few lines per work session is enough. It's 
 
 ---
 
+## Commit history — chronological summary
+
+This archive records the purpose of every repository commit. More detailed work-session notes appear in the following sections.
+
+### 2026-11-02 — `62c827f` — Initial commit
+
+- **What changed:** Added the starter site and project structure: `README.md`, `index.html`, `styles.css`, `app.js`, `data.js`, the business-case worksheet, and the initial project log.
+- **Project state:** TerraForma was established as a browser-only student prototype with no install or build step.
+
+### 2026-11-06 — `f8e36cd` — TerraForma MVP first commit
+
+- **What changed:** Replaced the generic starter experience with the first working TerraForma MVP: fictional property dashboard, sample observations, feature selection, local plan storage, and a responsive visual layout.
+- **Project state:** Established the first usable course demo around one fictional Atlantic Canada property.
+
+### 2026-11-07 — `9d7c3eb` — first run with first modifications
+
+- **What changed:** Added interactive sample map footprints, parcel-boundary and overlap checks, land-use totals, local plan migration and persistence, perspective viewpoints, guild concepts, infrastructure choices, crop and fruit selections, and the first configurable planting workflow.
+- **Project state:** Expanded the MVP from a sample dashboard into an interactive planning prototype.
+
+### 2026-11-07 — `4d46b6f` — add sourced plant profiles and bed settings
+
+- **What changed:** Added source-linked plant information cards, bed sun/watering settings, a rough crop-fit selector, and a guild layer/role summary with visible accuracy limits.
+- **Project state:** Made plant choices more configurable while clearly separating evidence from unsupported companion or regional claims.
+
+### 2026-11-07 — `6f6b27a` — add sourced plant profiles and regional caveats
+
+- **What changed:** Deepened the species catalog, linked selectable entries to source profiles, added safety and unknown-information notes, removed unsuitable/uncited choices, and strengthened regional and companion-compatibility caveats.
+- **Project state:** Improved source transparency and data accuracy across the plant catalog.
+
+### 2026-11-07 — `44e8c90` — strengthen design perspectives with grounded workflows
+
+- **What changed:** Reworked the permaculture, landscape, and homestead perspectives into source-linked planning workflows with distinct priorities, process steps, idea-specific cautions, and existing-feature connections.
+- **Project state:** Made the perspectives more useful and less dependent on unsupported expert claims.
+
+### 2026-11-07 — `7d70580` — add property brief and pre-planning checks
+
+- **What changed:** Added a browser-local property brief and seven advisory pre-planning checks covering boundaries, utilities, water, soil, rules, access, and maintenance.
+- **Project state:** Added project context while preserving the checklist's clear limits and keeping AI out of the MVP.
+
+### 2026-11-07 — `a16ce87` — refine MVP brief, themes, and plant menus
+
+- **What changed:** Added explicit brief Save/Cancel behavior, progressive disclosure, interface themes, a saved landscape-style preference, and more cautious plant/rain-garden choices.
+- **Project state:** Reduced first-use overwhelm and made user edits, source limits, and local-only storage clearer.
+
+### 2026-11-07 — `57d7da2` — add sized and snap-to-grid map footprints
+
+- **What changed:** Added freeform, rectangle, and square drawing modes; metre-based dimensions; 1 m, 5 m, and 10 m snapping; and capacity/boundary/overlap validation.
+- **Project state:** Made planned footprints more measurable and easier to place without claiming survey accuracy.
+
+### 2026-11-07 — `a0c2113` — add editable property profile
+
+- **What changed:** Added a separate local property-profile editor for name, general location, and approximate acreage or hectares.
+- **Project state:** Kept profile changes independent from plans, briefs, themes, and map boundaries.
+
+### 2026-11-07 — `35023d9` — feat: add local property outline editor
+
+- **What changed:** Added point-by-point property-boundary editing with keyboard/pointer tools, save/cancel behavior, malformed/self-crossing outline rejection, and protection for existing plans.
+- **Project state:** Provided a local-only editable outline foundation that is explicitly not a surveyed or georeferenced boundary.
+
+### 2026-11-07 — `9f4b999` — feat: add Halifax HRDEM terrain preview
+
+- **What changed:** Integrated Natural Resources Canada HRDEM WMS styles, including elevation colors, bare-earth hillshade, grayscale slope, and surface hillshade.
+- **Project state:** Added regional terrain context with clear limits around accuracy and parcel relevance.
+
+### 2026-11-07 — `f0d8509` — Add Waverley terrain test workspace
+
+- **What changed:** Added a separate Waverley terrain workspace with a fixed regional WMS preview and synthetic boundary/drawing workflow, while preserving Cedar Ridge as an archived demo.
+- **Project state:** Enabled workspace switching and independent storage for plans, profiles, briefs, and boundaries.
+
+### 2026-11-07 — `99e097e` — Improve map navigation and footprint editing
+
+- **What changed:** Added zoom/reset/pan controls, zoom-aware SVG coordinates, footprint movement and shape editing, circle footprints, feature focusing, and validation/reversion for invalid moves.
+- **Project state:** Made large and small map edits easier to inspect and revise.
+
+### 2026-11-12 — `b23063a` — Add individual bed planting and map pinch-to-zoom
+
+- **What changed:** Added pinch-to-zoom and a separately scrollable bed-level planting grid with clickable, numbered planting positions. Species, spacing, method, date, and source labels can be saved per position.
+- **Project state:** Added precise plant placement within beds while keeping map symbols scale-limited and schematic.
+
+### 2026-11-12 — `8495925` — Update PROJECT_LOG: mark all sessions as committed with commit SHAs
+
+- **What changed:** Corrected project-log commit references and added missing commit IDs to existing work-session records.
+- **Project state:** Improved the traceability of completed feature sessions.
+
+### 2026-11-12 — `ca8e226` — Add undo/redo for plan items with keyboard shortcut (Ctrl+Z)
+
+- **What changed:** Added an undo stack for plan additions, removals, and footprint edits, an undo button, and the Ctrl/Cmd+Z keyboard shortcut.
+- **Project state:** Made single-session plan corrections easier to recover.
+
+### 2026-11-12 — `9e6f969` — Update undo button state on every plan render
+
+- **What changed:** Updated undo-button availability whenever the plan is rendered.
+- **Project state:** Kept the undo control synchronized with remaining history.
+
+### 2026-11-12 — `cd76540` — Document undo/redo feature session
+
+- **What changed:** Added an undo/redo work-session entry to the project log.
+- **Project state:** Recorded implementation scope and validation for undo behavior.
+
+### 2026-11-12 — `e2b6310` — Add visual grid preview and distance/dimension labels while drawing
+
+- **What changed:** Added a visible snapping grid, live distance labels for freeform drawing, and live width/depth or diameter labels for shape previews.
+- **Project state:** Improved drawing feedback and approximate measurement visibility.
+
+### 2026-11-12 — `65549e8` — Enhance drawing status to display active grid snap setting
+
+- **What changed:** Added the active grid-snap setting to the map drawing status.
+- **Project state:** Made the current snapping behavior visible while placing features.
+
+### 2026-11-12 — `64384ca` — Document drawing feedback session in project log
+
+- **What changed:** Recorded the grid-preview and drawing-feedback implementation in the project log.
+- **Project state:** Added testing and accuracy notes for visual drawing aids.
+
+### 2026-11-12 — `ace884f` — Add feature note editor for plan items
+
+- **What changed:** Added an editable note panel for selected plan items, with save/deselect controls and browser-local persistence.
+- **Project state:** Allowed users to document design decisions and research questions alongside mapped features.
+
+### 2026-11-12 — `e60ea0c` — Document feature note editor session
+
+- **What changed:** Added the feature-note editor work-session entry to the project log.
+- **Project state:** Recorded note editing, persistence, undo integration, and validation.
+
+### 2026-11-15 — `fd79db6` — Add sourced terrain and water overlays
+
+- **What changed:** Added Nova Scotia vector contours and mapped-water overlays, separate proposed rain-garden visibility, labels, error/retry behavior, and attribution.
+- **Project state:** Expanded the terrain workspace with sourced regional information that remains distinct from proposed features.
+
+### 2026-11-15 — `bd2a535` — Merge branch 'main' of https://github.com/Mattstfx/TerraForma
+
+- **What changed:** Integrated the local branch with the latest `main` branch and preserved the in-progress project, terrain, and project-log changes.
+- **Project state:** Synced repository history before the final November feature and publication sessions.
+
+### 2026-11-16 — `f867b59` — Improve first-time planning experience
+
+- **What changed:** Added a three-step linked guide for the fictional-property workflow, clarified fictional versus sourced regional content, and repaired drawing status and measurement previews.
+- **Project state:** Improved first-time usability and corrected merge-regression issues in the core placement flow.
+
+### 2026-11-16 — `2900576` — Add interactive garden areas with beds and fencing
+
+- **What changed:** Added garden footprints, fenced polygon sides, nested bed placement, independent bed saving, deletion safeguards, and malformed-relationship handling.
+- **Project state:** Enabled one garden to contain separately editable beds and selectable fence sections.
+
+### 2026-11-16 — `0c02f2c` — Add compact anchored dropdown menus
+
+- **What changed:** Replaced full-screen native dropdown behavior with compact anchored menus, keyboard/type-search support, dynamic guild choices, and native-control fallback.
+- **Project state:** Improved dropdown usability at narrow widths and on touch-oriented layouts.
+
+### 2026-11-16 — `97d79e9` — Add perspective-based planning layouts
+
+- **What changed:** Added Observe & connect, Map studio, and Action desk layouts that reorder the existing workspace sections and adjust planning priorities.
+- **Project state:** Allowed users to compare three layout approaches without changing saved property or plan data.
+
+### 2026-11-16 — `afb2c14` — Add distinct planning feature symbols
+
+- **What changed:** Added a dedicated SVG symbol for each planning feature in the map and plan list, plus an observation-marker overlap fix.
+- **Project state:** Made mapped features easier to distinguish without changing their underlying footprint geometry.
+
+### 2026-11-16 — `338742e` — Improve map placement workflow
+
+- **What changed:** Organized feature placement into choose, configure, draw, and save stages; moved controls above the map; added keyboard guidance, live validation, protected unfinished drawings, and clearer approximate dimensions.
+- **Project state:** Made the primary add-feature workflow easier to understand and less prone to accidental replacement or cancellation.
+
+### 2026-11-16 — `1eb1c12` — Document project milestones and publish TerraForma site
+
+- **What changed:** Reconciled project-log milestone dates and commit IDs, organized the business-case working notes, and enabled GitHub Pages from the `main` branch.
+- **Project state:** Published the live student prototype and documented the remaining coursework and testing work.
+
+### 2026-11-16 — `b0e7ed9` — Update project log
+
+- **What changed:** Made a final project-log correction while documenting the published project state.
+- **Project state:** Improved the log's record of milestones and remaining work.
+
+### 2026-11-20 — `a540156` — Add fictional half-acre planning demo
+
+- **What changed:** Added a detailed fictional half-acre workspace with a house, woodland, curved driveway, closer contour intervals, suggested placements, simplified grading, and one-click feature placement.
+- **Project state:** Added a richer test environment without replacing the existing Cedar Ridge or Waverley workspaces.
+
+### 2026-11-20 — `f2cfb23` — Add experimental 3D property simulation
+
+- **What changed:** Added a dependency-free 3D-style projected scene with selectable objects, solar-time and tree-growth controls, approximate shadows, downhill-flow arrows, and a coarse closed-boundary rain simulation.
+- **Project state:** Extended the fictional workspace into an experimental visual model while retaining 2D map placement and explicit non-engineering limitations.
+
 ## Work sessions
 
 ### Session — 2026-11-20 — experimental 3D scene
